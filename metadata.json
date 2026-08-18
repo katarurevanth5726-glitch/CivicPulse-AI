@@ -1,0 +1,7 @@
+{
+  "name": "CivicPulse AI — Development Intelligence",
+  "description": "AI-powered civic development intelligence platform turning multilingual citizen voices and public indicators into evidence-based infrastructure priorities and digital twin simulations for BRICS policymakers.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
